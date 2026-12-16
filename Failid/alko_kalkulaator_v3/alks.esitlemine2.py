@@ -72,12 +72,12 @@ def lae_nupu_pilt(failinimi, laius=PILT_LAIUS, korgus=PILT_KORGUS, marginaal=7):
 
 
 # 3. Värvipalett ja teema
-TAUST_BG = "#0f2933"
-PANEEL_BG = "#163845"
-TABEL_PAIS = "#1f4e5f"
-TABEL_RIDA_2 = "#112d38"
-AKTSENT_KULD = "#ffd54f"
-SILDI_TAUST = "#f1f5f7"
+TAUST_BG = "#ff59db"
+PANEEL_BG = "#7D0977"
+TABEL_PAIS = "#50057f"
+TABEL_RIDA_2 = "#ED17BB"
+AKTSENT_KULD = "#e1bf4c"
+SILDI_TAUST = "#ffffff"
 
 sg.LOOK_AND_FEEL_TABLE["AlkoDark"] = {
     "BACKGROUND": TAUST_BG,
